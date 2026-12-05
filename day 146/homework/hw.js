@@ -141,13 +141,13 @@ let names = [
 
 let filtered1 = names.filter(name => name.length > 5)
 
-let mapped = names.map(name => name.toUpperCase())
+let mapped = names.map(name1 => name1.toUpperCase())
 
-names.forEach(name => {
-    console.log(name, name.length)
+names.forEach(name2 => {
+    console.log(name2, name2.length)
 })
 
-let index3 = names.findIndex(name => name === "Mariam")
+let index3 = names.findIndex(name3 => name3 === "Mariam")
 
 
 //6
@@ -167,3 +167,43 @@ filtered2.forEach(num11 => {
 let index4 = numbers.findIndex(num12 => num12 > 70)
 
 
+
+//7
+
+let numbers1 = [15, 28, 33, 42, 56, 67, 72, 85, 94, 105, 120, 135]
+
+let filtered3 = numbers.filter(num13 => num13 % 3 === 0 || num13 % 5 === 0)
+
+let mapped3 = filtered3.map(num14 => num14 * 4)
+
+let filteredmore = mapped3.filter(num15 => num15 > 100)
+
+let finalList = mapped3.forEach(num16 => {
+    console.log(num16)
+})
+
+let finalList1 = numbers1.findIndex(num17 => num17 > 100)
+
+
+//8
+
+
+let names2 = [
+  "Giorgi", "Ana", "Alexander", "Nika",
+  "Mariam", "Luka", "Gabrieli", "Dato",
+  "Sandro", "Elene"
+]
+
+let filtered5 = names.filter(name4 => name4.length > 5)
+
+let mapped5 = filtered.map(name5 => name5.toUpperCase())
+
+let finalList2 = mapped.filter(name6 => name6.startsWith("A"))
+
+finalArray.forEach(name7 => {
+    console.log(name7, name7.length)
+})
+
+let index5 = names.findIndex(name8 => name8.length < 4)
+
+console.log(index)
