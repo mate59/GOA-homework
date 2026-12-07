@@ -10,13 +10,9 @@ console.log(newNumbers)
 
 
 
-
 let doubled = numbers.map(num2 => {
     return num2 * 3
 })
-
-
-
 
 
 
@@ -27,7 +23,6 @@ numbers.forEach(num3 => {
         console.log(num3 + "Odd")
     }
 })
-
 
 
 
@@ -207,3 +202,51 @@ finalArray.forEach(name7 => {
 let index5 = names.findIndex(name8 => name8.length < 4)
 
 console.log(index)
+
+
+//9
+
+let firstGroup = [12, 45, 67, 80, 23]
+let secondGroup = [90, 34, 56, 100, 15]
+
+let combined = firstGroup.concat(secondGroup)
+
+let filtered6 = combined.filter(num18 => num18 > 40)
+
+let mapped6 = filtered6.map(num19 => num19 * 3)
+
+let finalArray = mapped6.filter(num20 => num20 < 150)
+
+finalArray.forEach(num22 => {
+    console.log(num22)
+})
+
+let index6 = combined.findIndex(num23 => num23 > 50)
+
+
+//10
+
+
+let numbers7 = [17, 24, 35, 42, 51, 68, 73, 84, 95, 102, 115, 126, 139, 150]
+
+let filtered7 = numbers.filter(num24 => num24 % 2 === 0 || num24 % 3 === 0)
+
+let squared = filtered.map(num25 => num25 * num25)
+
+let greater = squared.filter(num26 => num26 > 1000)
+
+let subtracted = greater.map(num27=> num27 - 500)
+
+let finalArray7 = subtracted.filter(num28 => num28 % 2 === 0)
+
+finalArray.forEach(num29 => num29)
+
+let index7 = numbers.findIndex(num30 => num30 > 100)
+
+
+//11
+
+
+let numbers8 = [12, 25, 8, 40, 15, 30]
+
+let sum = numbers.reduce((total, num) => total + num, 0)
