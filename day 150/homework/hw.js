@@ -140,3 +140,41 @@ product.addStock(5)
 product.sell(3)
 product.showProduct()
 
+
+//5
+
+
+let car = {
+    brand: "volkswagen",
+    model: "cc",
+    color: "silver",
+    fuel: 25,
+    kilometers: 350000,
+
+    showInfo(){
+        console.log(car.brand, car.model, car.color, car.fuel, car.kilometers)
+    },
+
+    drive(distance){
+        car.kilometers += distance
+    },
+
+    refuel(amount){
+        car.fuel += amount
+    },
+
+    showFuel(){
+        console.log(car.fuel)
+    },
+
+    paint(newColor){
+        car.color = newColor
+    }
+}
+
+car.showInfo()
+car.drive(100)
+car.refuel(20)
+car.showFuel()
+car.paint("jet black")
+car.showInfo()
