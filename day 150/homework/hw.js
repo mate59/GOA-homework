@@ -178,3 +178,289 @@ car.refuel(20)
 car.showFuel()
 car.paint("jet black")
 car.showInfo()
+
+//6
+
+let student = {
+    name: "Goga",
+    age: 16,
+    address: {
+        city: "Tbilisi",
+        street: "Rustaveli",
+        number: 15
+    },
+    grades: {
+        math: 95,
+        english: 88,
+        history: 76
+    },
+
+    livesIn(){
+        console.log(student.address.city)
+    },
+
+    mathPoints(){
+        console.log(student.grades.math)
+    },
+
+    livesInNew(newPlace){
+        student.address.city = newPlace
+    },
+
+    englisPoints(newPoints){
+        student.grades.english = newPoints
+    },
+
+    newGrade(){
+        student.grades = "physics"
+    },
+
+    deleted(){
+        delete student.address.street
+    },
+
+    addCountry() {
+        student.address.country = "Georgia"
+    }
+}
+
+
+//7
+
+
+let computer = {
+    brand: "Asus",
+    model: "ROG",
+    specifications: {
+        processor: "Intel i7",
+        ram: 16,
+        storage: 512
+    },
+    accessories: {
+        keyboard: "RGB",
+        mouse: "Logitech",
+        headphones: "Sony"
+    },
+
+    processorName() {
+        console.log(computer.specifications.processor)
+    },
+
+    mouseName() {
+        console.log(computer.accessories.mouse)
+    },
+
+    newProcessor(newName) {
+        computer.specifications.processor = newName
+    },
+
+    newRam(newRam) {
+        computer.specifications.ram = newRam
+    },
+
+    newGpu() {
+        computer.specifications.gpu = "RTX 4060"
+    },
+
+    deleted() {
+        delete computer.accessories.headphones
+    },
+
+    addMonitor() {
+        computer.accessories.monitor = "Samsung"
+    }
+}
+
+
+//8
+
+
+let store = {
+    name: "Tech Store",
+    location: {
+        city: "Batumi",
+        country: "Georgia"
+    },
+    product: {
+        name: "Laptop",
+        price: 1500,
+        details: {
+            color: "Black",
+            weight: 2,
+            warranty: 2
+        }
+    },
+
+    storeCity() {
+        console.log(store.location.city)
+    },
+
+    productPrice() {
+        console.log(store.product.price)
+    },
+
+    productColor() {
+        console.log(store.product.details.color)
+    },
+
+    newProduct(newName) {
+        store.product.name = newName
+    },
+
+    newWarranty(newTime) {
+        store.product.details.warranty = newTime
+    },
+
+    addBrand() {
+        store.product.details.brand = "Asus"
+    },
+
+    deleted() {
+        delete store.location.country
+    },
+
+    addStreet() {
+        store.location.street = "Rustaveli"
+    }
+}
+
+//9
+
+let car1 = {
+    brand: "BMW",
+    model: "M5",
+    engine: {
+        type: "V8",
+        horsepower: 600,
+        volume: 4.4
+    },
+    owner: {
+        name: "Nika",
+        age: 25,
+        address: {
+            city: "Tbilisi",
+            street: "Chavchavadze"
+        }
+    },
+
+    engineType() {
+        console.log(car1.engine.type)
+    },
+
+    ownerName() {
+        console.log(car1.owner.name)
+    },
+
+    ownerCity() {
+        console.log(car1.owner.address.city)
+    },
+
+    newHorsepower(newPower) {
+        car1.engine.horsepower = newPower
+    },
+
+    newAge(newAge) {
+        car1.owner.age = newAge
+    },
+
+    newFuelType() {
+        car1.engine.fuelType = "Petrol"
+    },
+
+    deleted() {
+        delete car1.owner.address.street
+    },
+
+    addCountry() {
+        car1.owner.address.country = "Georgia"
+    }
+}
+
+//10
+
+
+let game = {
+    title: "Adventure Game",
+    player: {
+        name: "Alex",
+        stats: {
+            health: 100,
+            level: 5,
+            experience: 250
+        },
+        inventory: {
+            weapon: "Sword",
+            armor: "Shield",
+            coins: 500
+        }
+    },
+    settings: {
+        sound: true,
+        difficulty: "Hard"
+    },
+
+    playerName() {
+        console.log(game.player.name)
+    },
+
+    playerHealth() {
+        console.log(game.player.stats.health)
+    },
+
+    playerWeapon() {
+        console.log(game.player.inventory.weapon)
+    },
+
+    gameDifficulty() {
+        console.log(game.settings.difficulty)
+    },
+
+    newName(newName) {
+        game.player.name = newName
+    },
+
+    newExperience(newExperience) {
+        game.player.stats.experience = newExperience
+    },
+
+    newWeapon(newWeapon) {
+        game.player.inventory.weapon = newWeapon
+    },
+
+    addPotion() {
+        game.player.inventory.potion = "Health Potion"
+    },
+
+    deleted() {
+        delete game.settings.sound
+    },
+
+    addEnergy() {
+        game.player.stats.energy = 100
+    },
+
+    addLanguage() {
+        game.settings.language = "English"
+    },
+
+    newCoins(newCoins) {
+        game.player.inventory.coins = newCoins
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
